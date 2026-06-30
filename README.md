@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DevSphere Setup & Execution Guide
 
 DevSphere is a campus developer growth and achievement management platform for CIT Chennai. The project is split into two components connecting to a shared Supabase backend:
@@ -111,3 +112,7 @@ Use the following credentials to log in (password is identical for all users):
 | **Student** | `arjun.k@citchennai.edu.in` |
 | **Advisor** | `advisor.cse@citchennai.edu.in` |
 | **Admin** | `admin@citchennai.edu.in` |
+=======
+# DevSphere
+DevSphere is an open-source Developer Growth Platform that empowers colleges to manage student technical achievements, hackathons, projects, certifications, and coding profiles through role-based dashboards for Students, Advisors, and Administrators.
+>>>>>>> 301486d531152ba43ad36ce05cfb47b509027123
